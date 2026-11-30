@@ -39,7 +39,7 @@ export default function About() {
               The Single Complete Set Rule
             </h3>
             <p>
-              In high fashion tailoring, no master tailor would ever recommend pairing an exquisite suit jacket with an alien pair of trousers. We hold the tracksuit to the identical standard of sartorial integrity. Every Elvane Wear tracksuit is strictly designed and sold as a harmonious 1-piece tracksuit set.
+              In high fashion tailoring, no master tailor would ever recommend pairing an exquisite suit jacket with an alien pair of trousers. We hold the tracksuit to the identical standard of sartorial integrity. Every Elvane Wears tracksuit is strictly designed and sold as a harmonious 1-piece tracksuit set.
             </p>
             <p style={{ marginTop: '16px' }}>
               From initial fabric spinning in Faisalabad to precision dyeing in single-batch dye lots, the jacket and trousers live as one entity—balanced in GSM weight, tensile stretch, and monochrome tone.

@@ -28,7 +28,7 @@ export default function ReturnsPolicy() {
             Returns & <em style={{ fontStyle: 'italic', color: 'var(--champagne)' }}>Exchange Policy</em>
           </h1>
           <p style={{ fontSize: '16px', color: 'var(--ash)', maxWidth: '620px', margin: '0 auto', lineHeight: 1.7 }}>
-            Every Elvane Wear tracksuit is crafted to perfection. If the silhouette, fit, or drape does not exceed your expectations, our 7-day complimentary concierge exchange is at your service.
+            Every Elvane Wears tracksuit is crafted to perfection. If the silhouette, fit, or drape does not exceed your expectations, our 7-day complimentary concierge exchange is at your service.
           </p>
         </div>
 
@@ -129,7 +129,7 @@ export default function ReturnsPolicy() {
             <div style={{ display: 'flex', gap: '14px', alignItems: 'flex-start' }}>
               <CheckCircle2 size={18} color="var(--success)" style={{ flexShrink: 0, marginTop: '4px' }} />
               <div>
-                <strong style={{ color: 'var(--graphite)' }}>Original Condition:</strong> The tracksuit set must be unworn, unwashed, unaltered, and free of fragrances, lint, or pet hair, with all original Elvane Wear tags and packaging intact.
+                <strong style={{ color: 'var(--graphite)' }}>Original Condition:</strong> The tracksuit set must be unworn, unwashed, unaltered, and free of fragrances, lint, or pet hair, with all original Elvane Wears tags and packaging intact.
               </div>
             </div>
 

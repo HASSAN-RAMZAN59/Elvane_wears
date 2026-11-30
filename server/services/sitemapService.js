@@ -101,6 +101,9 @@ export async function syncSitemapToDisk() {
       path.resolve(__dirname, '../../client/dist'),
       path.resolve(__dirname, '../../../elvanewears.com'),
       path.resolve(__dirname, '../../elvanewears.com'),
+      path.resolve(__dirname, '../../../public_html'),
+      path.resolve(__dirname, '../../public_html'),
+      path.resolve(__dirname, '../../public_html/elvanewears.com'),
       path.resolve(__dirname, '../public'),
     ];
 

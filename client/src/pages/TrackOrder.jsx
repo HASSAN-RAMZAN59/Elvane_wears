@@ -232,7 +232,7 @@ export default function TrackOrder() {
                 )}
                 {orderData.orderStatus === 'Processing' && (
                   <p>
-                    📦 <strong>In Tailored Packaging:</strong> Your order is undergoing final quality inspection and being packed with signature Elvane Wear seals for courier pickup.
+                    📦 <strong>In Tailored Packaging:</strong> Your order is undergoing final quality inspection and being packed with signature Elvane Wears seals for courier pickup.
                   </p>
                 )}
                 {orderData.orderStatus === 'Dispatched' && (
@@ -242,7 +242,7 @@ export default function TrackOrder() {
                 )}
                 {orderData.orderStatus === 'Delivered' && (
                   <p>
-                    🎉 <strong>Delivered Successfully:</strong> Your parcel has been delivered and payment received at your doorstep. Thank you for choosing Elvane Wear!
+                    🎉 <strong>Delivered Successfully:</strong> Your parcel has been delivered and payment received at your doorstep. Thank you for choosing Elvane Wears!
                   </p>
                 )}
                 {orderData.orderStatus === 'Cancelled' && (

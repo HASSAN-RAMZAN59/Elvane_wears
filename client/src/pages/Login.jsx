@@ -146,7 +146,7 @@ export default function Login() {
         </form>
 
         <div style={{ marginTop: '32px', textAlign: 'center', fontSize: '13px', color: 'var(--ash)' }}>
-          <span>New to Elvane Wear? </span>
+          <span>New to Elvane Wears? </span>
           <Link to={`/register?redirect=${encodeURIComponent(redirect)}`} style={{ color: 'var(--graphite)', fontWeight: 600 }}>
             Create an Account
           </Link>
@@ -165,7 +165,7 @@ export default function Login() {
             gap: '8px',
           }}
         >
-          <span>Protected by Elvane Wear Security</span>
+          <span>Protected by Elvane Wears Security</span>
         </div>
       </motion.div>
     </div>

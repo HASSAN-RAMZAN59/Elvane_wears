@@ -258,7 +258,7 @@ export default function SuperAdminDashboard() {
       <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'flex-start', gap: '20px', marginBottom: '32px' }}>
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
-            <img src="/logo.png" alt="Elvane Wear" style={{ height: '46px', width: 'auto', objectFit: 'contain' }} />
+            <img src="/logo.png" alt="Elvane Wears" style={{ height: '46px', width: 'auto', objectFit: 'contain' }} />
             <span
               style={{
                 display: 'inline-flex',
@@ -276,7 +276,7 @@ export default function SuperAdminDashboard() {
               }}
             >
               <Shield size={12} />
-              <span>Elvane Wear — Super Admin Authority</span>
+              <span>Elvane Wears — Super Admin Authority</span>
             </span>
           </div>
 

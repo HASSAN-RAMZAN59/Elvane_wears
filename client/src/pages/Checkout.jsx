@@ -438,7 +438,7 @@ export default function Checkout() {
               </div>
 
               <p style={{ fontSize: '11px', color: 'var(--mist)', textAlign: 'center', marginTop: '16px' }}>
-                By placing this order, you agree to Elvane Wear terms & return policy.
+                By placing this order, you agree to Elvane Wears terms & return policy.
               </p>
             </div>
           </div>

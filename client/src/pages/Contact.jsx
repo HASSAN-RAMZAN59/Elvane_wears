@@ -78,7 +78,7 @@ export default function Contact() {
                 <div>
                   <p className="eyebrow" style={{ marginBottom: '4px' }}>Location</p>
                   <p style={{ fontSize: '14px', color: 'var(--charcoal)', lineHeight: 1.6 }}>
-                    Elvane Wear Atelier<br />
+                    Elvane Wears Atelier<br />
                     Sargodha Road Near Eden Orchard<br />
                     Faisalabad 38000, Pakistan
                   </p>

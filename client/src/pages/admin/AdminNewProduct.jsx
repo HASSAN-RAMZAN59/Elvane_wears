@@ -102,7 +102,7 @@ export default function AdminNewProduct() {
       .replace(/(^-|-$)+/g, '');
     setSlug(genSlug);
     if (!seoTitle) {
-      setSeoTitle(val ? `${val} — Luxury Tracksuit Pakistan | Elvane Wear` : '');
+      setSeoTitle(val ? `${val} — Luxury Tracksuit Pakistan | Elvane Wears` : '');
     }
     if (!imageAlt) {
       setImageAlt(val ? `${val} - Luxury Tracksuit Set Pakistan` : '');
@@ -1098,7 +1098,7 @@ export default function AdminNewProduct() {
               <span style={{ color: '#5f6368', fontSize: '12px' }}>› product › {slug || 'tracksuit-slug'}</span>
             </div>
             <h4 style={{ fontSize: '18px', color: '#1a0dab', fontWeight: 500, fontFamily: 'Arial, sans-serif', lineHeight: 1.3, marginBottom: '4px' }}>
-              {seoTitle || (title ? `${title} — Luxury Tracksuit Pakistan | Elvane Wear` : 'Tracksuit Set Title — Elvane Wear')}
+              {seoTitle || (title ? `${title} — Luxury Tracksuit Pakistan | Elvane Wears` : 'Tracksuit Set Title — Elvane Wears')}
             </h4>
             <p style={{ fontSize: '13px', color: '#4d5156', fontFamily: 'Arial, sans-serif', lineHeight: 1.4, margin: 0 }}>
               {metaDescription || (description ? description.slice(0, 155) + '...' : 'Shop luxury minimalist tracksuit sets crafted from premium combed cotton, luxury fleece, and heavyweight loopback in Pakistan with Cash on Delivery.')}

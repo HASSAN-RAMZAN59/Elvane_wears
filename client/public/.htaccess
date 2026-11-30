@@ -2,7 +2,10 @@
   RewriteEngine On
   RewriteBase /
 
-  # Serve existing files directly (robots.txt, sitemap.xml, assets, images)
+  # Real-time Dynamic XML Sitemap: dynamically generated from MongoDB
+  RewriteRule ^sitemap\.xml$ /api/sitemap.xml [L]
+
+  # Serve existing files directly (robots.txt, assets, images)
 
   RewriteRule ^index\.html$ - [L]
   RewriteCond %{REQUEST_FILENAME} !-f

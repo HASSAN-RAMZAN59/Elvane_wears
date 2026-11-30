@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://elvanewears.com/</loc>
     <changefreq>daily</changefreq>
@@ -31,44 +32,66 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://elvanewears.com/product/french-terry-heavyweight-set</loc>
+    <loc>https://elvanewears.com/product/men-s-classic-minimal-3-stripe-tracksuit-set-full-zip-jacket-track-pants</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/up56alno/image/upload/v1795560425/elvena_wear/products/eg2capubxuonz7szddcv.jpg</image:loc>
+      <image:title>Men&apos;s Classic Minimal 3-Stripe Tracksuit Set – Full Zip Jacket &amp; Track Pants</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://elvanewears.com/product/tailored-zip-pocket-street-tracksuit</loc>
+    <loc>https://elvanewears.com/product/men-s-colorblock-3-stripe-tracksuit-set-full-zip-jacket-track-pants</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/up56alno/image/upload/v1795305682/elvena_wear/products/zjztgc2xw60rzeydpyq1.jpg</image:loc>
+      <image:title>Men&apos;s Colorblock 3-Stripe Tracksuit Set – Full Zip Jacket &amp; Track Pants</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://elvanewears.com/product/cashmere-touch-tri-tone-ensemble</loc>
+    <loc>https://elvanewears.com/product/men-s-classic-3-stripe-tracksuit-set-full-zip-jacket-track-pants</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/up56alno/image/upload/v1795300293/elvena_wear/products/fe8dvfi5xofkxebfjjpd.jpg</image:loc>
+      <image:title>Men&apos;s Classic 3-Stripe Tracksuit Set – Full Zip Jacket &amp; Track Pants</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://elvanewears.com/product/signature-velour-gold-edition-tracksuit</loc>
+    <loc>https://elvanewears.com/product/elvan-wears-men-s-premium-urban-tech-tracksuit-set-full-zip-hoodie-jogger-pants</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/up56alno/image/upload/v1795297464/elvena_wear/products/bbpartla20ccnidmif8s.jpg</image:loc>
+      <image:title>Elvan Wears Men&apos;s Premium Urban Tech Tracksuit Set – Full Zip Hoodie &amp; Jogger Pants</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://elvanewears.com/product/minimalist-duo-tone-studio-tracksuit</loc>
+    <loc>https://elvanewears.com/product/skechers-classic-piping-tracksuit-set-for-men-premium-full-zip-sportswear-co-ord-set</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/up56alno/image/upload/v1795042287/elvena_wear/products/dht2nokez0ymstcmcrlw.jpg</image:loc>
+      <image:title>Skechers Classic Piping Tracksuit Set for Men – Premium Full Zip Sportswear Co-Ord Set</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://elvanewears.com/product/atelier-monogram-quad-color-tracksuit</loc>
+    <loc>https://elvanewears.com/product/elite-colorblock-tracksuit-men-s-two-piece-set</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/up56alno/image/upload/v1795023593/elvena_wear/products/jw88gduc9ctwskecscxh.jpg</image:loc>
+      <image:title>Elite Colorblock Tracksuit – Men&apos;s Two-Piece Set</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://elvanewears.com/product/engineered-performance-tracksuit</loc>
+    <loc>https://elvanewears.com/product/men-s-premium-raglan-zip-up-tracksuit-2-piece-athletic-set</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://elvanewears.com/product/heritage-3-stripes-retro-tracksuit</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://res.cloudinary.com/up56alno/image/upload/v1794754915/elvena_wear/products/mofrck0thwroyiwriptk.jpg</image:loc>
+      <image:title>Men&apos;s Premium Raglan Zip-Up Tracksuit – 2 Piece Athletic Set</image:title>
+    </image:image>
   </url>
 </urlset>
-

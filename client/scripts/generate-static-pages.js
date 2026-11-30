@@ -60,9 +60,9 @@ function formatSlugTitle(slug) {
 // Extract product slugs from API if running, or fallback to public/sitemap.xml
 let productRoutes = [];
 try {
-  const apiUrl = process.env.VITE_API_URL || 'http://127.0.0.1:5001';
+  const apiUrl = process.env.VITE_API_URL || 'https://elvanewears.com';
   const cleanApiUrl = apiUrl.replace(/\/$/, '');
-  const response = await fetch(`${cleanApiUrl}/api/products`, { signal: AbortSignal.timeout(2000) });
+  const response = await fetch(`${cleanApiUrl}/api/products`, { signal: AbortSignal.timeout(5000) });
   if (response.ok) {
     const data = await response.json();
     const products = Array.isArray(data) ? data : data.products || [];

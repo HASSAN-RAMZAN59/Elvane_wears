@@ -42,7 +42,7 @@ export const sendEmail = async ({ to, subject, html, replyTo }) => {
       );
 
       const mailOptions = {
-        from: `"Elvane Wear" <${process.env.FROM_EMAIL || process.env.SMTP_USER || 'elvane.wears@gmail.com'}>`,
+        from: `"Elvane Wears" <${process.env.FROM_EMAIL || process.env.SMTP_USER || 'elvane.wears@gmail.com'}>`,
         to,
         subject,
         html,
@@ -63,7 +63,7 @@ export const sendEmail = async ({ to, subject, html, replyTo }) => {
   if (process.env.RESEND_API_KEY && process.env.RESEND_API_KEY.startsWith('re_')) {
     try {
       const resend = new Resend(process.env.RESEND_API_KEY);
-      const fromAddress = process.env.RESEND_FROM || process.env.FROM_EMAIL || 'Elvane Wear <onboarding@resend.dev>';
+      const fromAddress = process.env.RESEND_FROM || process.env.FROM_EMAIL || 'Elvane Wears <onboarding@resend.dev>';
       
       const emailPayload = {
         from: fromAddress,

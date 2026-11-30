@@ -108,15 +108,17 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 app.use('/seed', express.static(path.join(__dirname, 'uploads', 'seed')));
 
 // Root & Health check
-app.get(['/', '/api'], (req, res) => res.json({ status: 'ok', message: 'Elvane Wear API is running' }));
+app.get(['/', '/api'], (req, res) => res.json({ status: 'ok', message: 'Elvane Wears API is running' }));
 app.get(['/health', '/api/health'], (req, res) => res.json({ status: 'ok', timestamp: new Date() }));
 
-// Dynamic XML Sitemap for Google Search Console
+// Dynamic XML Sitemap for Google Search Console (Live & Real-time)
 app.get(['/sitemap.xml', '/api/sitemap.xml'], async (req, res) => {
   try {
     const xml = await generateSitemapXml();
     res.header('Content-Type', 'application/xml; charset=utf-8');
-    res.header('Cache-Control', 'public, max-age=3600, s-maxage=3600');
+    res.header('Cache-Control', 'no-cache, no-store, must-revalidate');
+    res.header('Pragma', 'no-cache');
+    res.header('Expires', '0');
     res.send(xml);
   } catch (error) {
     console.error('Error generating dynamic sitemap:', error);
@@ -160,7 +162,7 @@ app.use((err, req, res, next) => {
 
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
-  console.log(`\n🏛️  Elvane Wear Server running on port ${PORT}`);
+  console.log(`\n🏛️  Elvane Wears Server running on port ${PORT}`);
   console.log(`📡 API: http://localhost:${PORT}/api`);
   console.log(`🌐 Client: ${process.env.CLIENT_URL || 'http://localhost:5173'}\n`);
 });
