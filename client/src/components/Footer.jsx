@@ -125,7 +125,7 @@ export default function Footer() {
             <div style={{ marginBottom: '16px' }}>
               <img
                 src="/logo.png"
-                alt="Elvane Wear"
+                alt="Elvane Wears"
                 width={240}
                 height={62}
                 loading="lazy"
@@ -138,7 +138,7 @@ export default function Footer() {
                 }}
               />
               <h2 style={{ position: 'absolute', width: 1, height: 1, padding: 0, margin: -1, overflow: 'hidden', clip: 'rect(0, 0, 0, 0)', border: 0 }}>
-                Elvane Wear
+                Elvane Wears
               </h2>
             </div>
             <p
@@ -294,7 +294,7 @@ export default function Footer() {
             color: 'var(--ash)',
           }}
         >
-          <p>© {new Date().getFullYear()} Elvane Wear. Crafted for high-fashion excellence.</p>
+          <p>© {new Date().getFullYear()} Elvane Wears. Crafted for high-fashion excellence.</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 24px' }}>
             <span>Cash on Delivery (Nationwide)</span>
             <span>•</span>

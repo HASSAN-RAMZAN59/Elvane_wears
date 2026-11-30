@@ -21,32 +21,32 @@ const STATIC_ROUTES = [
   {
     path: 'shop',
     canonical: `${BASE_URL}/shop`,
-    title: 'Shop Luxury Minimalist Tracksuits & Sets | Elvane Wear',
-    description: 'Explore all limited-edition luxury tracksuits, premium heavyweight French terry sets, and refined loungewear crafted by Elvane Wear Atelier in Pakistan.',
+    title: 'Shop Luxury Minimalist Tracksuits & Sets | Elvane Wears',
+    description: 'Explore all limited-edition luxury tracksuits, premium heavyweight French terry sets, and refined loungewear crafted by Elvane Wears Atelier in Pakistan.',
   },
   {
     path: 'about',
     canonical: `${BASE_URL}/about`,
-    title: 'About Our Brand & Faisalabad Heritage Craftsmanship | Elvane Wear',
-    description: 'Learn about Elvane Wear Atelier: engineered for movement, designed for stillness. Textile heritage, slow fashion, and architectural tailoring in Faisalabad, Pakistan.',
+    title: 'About Our Brand & Faisalabad Heritage Craftsmanship | Elvane Wears',
+    description: 'Learn about Elvane Wears Atelier: engineered for movement, designed for stillness. Textile heritage, slow fashion, and architectural tailoring in Faisalabad, Pakistan.',
   },
   {
     path: 'contact',
     canonical: `${BASE_URL}/contact`,
-    title: 'Client Care & Atelier Inquiries | Elvane Wear',
-    description: 'Get in touch with the Elvane Wear Atelier team for styling guidance, sizing consultations, bespoke orders, and order assistance.',
+    title: 'Client Care & Atelier Inquiries | Elvane Wears',
+    description: 'Get in touch with the Elvane Wears Atelier team for styling guidance, sizing consultations, bespoke orders, and order assistance.',
   },
   {
     path: 'returns',
     canonical: `${BASE_URL}/returns`,
-    title: 'Returns & Exchange Policy | Elvane Wear Client Care Guarantee',
+    title: 'Returns & Exchange Policy | Elvane Wears Client Care Guarantee',
     description: 'Read our comprehensive client care guarantee and hassle-free returns & exchange policy for luxury tracksuit sets across Pakistan.',
   },
   {
     path: 'track',
     canonical: `${BASE_URL}/track`,
-    title: 'Track Your Order Status | Elvane Wear Pakistan',
-    description: 'Track the real-time shipping and courier delivery status of your Elvane Wear luxury tracksuit order.',
+    title: 'Track Your Order Status | Elvane Wears Pakistan',
+    description: 'Track the real-time shipping and courier delivery status of your Elvane Wears luxury tracksuit order.',
   },
 ];
 
@@ -70,8 +70,8 @@ try {
       productRoutes = products.map((p) => ({
         path: `product/${p.slug}`,
         canonical: `${BASE_URL}/product/${p.slug}`,
-        title: `${p.seoTitle || formatSlugTitle(p.slug)} | Luxury Tracksuits Pakistan | Elvane Wear`,
-        description: p.metaDescription || `Shop the ${p.title || formatSlugTitle(p.slug)} complete luxury minimalist tracksuit set crafted in Pakistan with Cash on Delivery.`,
+        title: `${p.seoTitle || formatSlugTitle(p.slug)} | Luxury Tracksuits Pakistan | Elvane Wears`,
+        description: p.metaDescription || `Shop the ${p.title || formatSlugTitle(p.slug)} complete luxury minimalist tracksuit set crafted in Pakistan by Elvane Wears with Cash on Delivery.`,
       }));
     }
   }
@@ -88,8 +88,8 @@ if (productRoutes.length === 0 && fs.existsSync(sitemapPath)) {
     productRoutes.push({
       path: `product/${slug}`,
       canonical: `${BASE_URL}/product/${slug}`,
-      title: `${formatSlugTitle(slug)} | Luxury Tracksuits Pakistan | Elvane Wear`,
-      description: `Shop the ${formatSlugTitle(slug)} complete luxury minimalist tracksuit set crafted for comfort, style, and everyday elegance in Pakistan with Cash on Delivery.`,
+      title: `${formatSlugTitle(slug)} | Luxury Tracksuits Pakistan | Elvane Wears`,
+      description: `Shop the ${formatSlugTitle(slug)} complete luxury minimalist tracksuit set crafted for comfort, style, and everyday elegance in Pakistan by Elvane Wears with Cash on Delivery.`,
     });
   }
 }

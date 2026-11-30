@@ -94,7 +94,7 @@ export default function Navbar() {
           >
             <img
               src="/logo.png"
-              alt="Elvane Wear"
+              alt="Elvane Wears"
               width={180}
               height={46}
               fetchPriority="high"
@@ -106,7 +106,7 @@ export default function Navbar() {
               }}
             />
             <span style={{ position: 'absolute', width: 1, height: 1, padding: 0, margin: -1, overflow: 'hidden', clip: 'rect(0, 0, 0, 0)', border: 0 }}>
-              Elvane Wear
+              Elvane Wears
             </span>
           </Link>
         </div>

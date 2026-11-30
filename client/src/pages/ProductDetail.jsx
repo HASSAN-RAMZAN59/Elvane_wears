@@ -58,7 +58,7 @@ export default function ProductDetail() {
     if (!product) return;
 
     const previousTitle = document.title;
-    const pageTitle = product.seoTitle || `${product.title} | Luxury Tracksuits Pakistan | Elvane Wear`;
+    const pageTitle = product.seoTitle || `${product.title} | Luxury Tracksuits Pakistan | Elvane Wears`;
     document.title = pageTitle;
 
     const metaDescContent = product.metaDescription || product.description?.slice(0, 160) || 'Shop complete luxury minimalist tracksuit sets crafted for comfort, style, and everyday elegance in Pakistan with Cash on Delivery.';
@@ -115,7 +115,7 @@ export default function ProductDetail() {
       sku: product._id,
       brand: {
         '@type': 'Brand',
-        name: 'Elvane Wear'
+        name: 'Elvane Wears'
       },
       offers: {
         '@type': 'Offer',
@@ -126,7 +126,7 @@ export default function ProductDetail() {
         availability: 'https://schema.org/InStock',
         seller: {
           '@type': 'Organization',
-          name: 'Elvane Wear Atelier Pakistan'
+          name: 'Elvane Wears Atelier Pakistan'
         }
       }
     };

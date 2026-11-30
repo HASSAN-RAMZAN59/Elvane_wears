@@ -172,6 +172,21 @@ export default function Home() {
               textShadow: '0 2px 25px rgba(0, 0, 0, 0.7)',
             }}
           >
+            <span
+              style={{
+                display: 'block',
+                fontFamily: "'Inter', sans-serif",
+                fontSize: 'clamp(15px, 2vw, 22px)',
+                fontWeight: 600,
+                letterSpacing: '0.22em',
+                textTransform: 'uppercase',
+                color: '#E5C189',
+                marginBottom: '8px',
+                textShadow: '0 2px 15px rgba(0, 0, 0, 0.8)',
+              }}
+            >
+              Elvane Wears
+            </span>
             Luxury in <em style={{ fontStyle: 'italic', fontWeight: 400, color: '#E5C189' }}>motion</em>.
           </motion.h1>
 
@@ -189,7 +204,7 @@ export default function Home() {
               textShadow: '0 2px 14px rgba(0, 0, 0, 0.7)',
             }}
           >
-            Engineered for movement. Designed for stillness. Complete, minimalist tracksuit sets crafted from premium combed cotton, luxury fleece, and heavyweight loopback in Pakistan.
+            Engineered by Elvane Wears for movement. Designed for stillness. Complete, minimalist tracksuit sets crafted from premium combed cotton, luxury fleece, and heavyweight loopback in Pakistan.
           </motion.p>
 
           {/* Buttons */}
@@ -415,7 +430,7 @@ export default function Home() {
                   src={optimizeImageUrl(item.src, { width: 480 })}
                   srcSet={getResponsiveSrcSet(item.src, [240, 480])}
                   sizes="(max-width: 640px) 33vw, 16vw"
-                  alt={`Elvane Wear Collection ${idx + 1}`}
+                  alt={`Elvane Wears Collection ${idx + 1}`}
                   loading="lazy"
                   decoding="async"
                   width={280}

@@ -28,7 +28,7 @@ export default function About() {
             Designed for <em style={{ fontStyle: 'italic' }}>stillness</em>.
           </h1>
           <p style={{ fontSize: '18px', color: 'var(--ash)', maxWidth: '640px', margin: '0 auto', lineHeight: 1.7 }}>
-            Elvane Wear was born from an uncompromising rebellion against the disposable nature of mass athletic wear.
+            Elvane Wears was born from an uncompromising rebellion against the disposable nature of mass athletic wear.
           </p>
         </div>
 

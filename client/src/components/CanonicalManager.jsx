@@ -5,38 +5,38 @@ const BASE_URL = 'https://elvanewears.com';
 
 const ROUTE_META = {
   '/': {
-    title: 'Elvane Wear — Luxury Minimalist Tracksuit Sets Pakistan',
-    description: 'Discover luxury minimalist tracksuit sets crafted from pure cashmere-touch, merino wool, and heavyweight French terry. Handcrafted in Pakistan with Cash on Delivery.',
+    title: "Elvane Wears | Premium Men's Tracksuits in Pakistan",
+    description: 'Discover luxury minimalist tracksuit sets crafted from pure cashmere-touch, merino wool, and heavyweight French terry. Handcrafted in Pakistan by Elvane Wears with Cash on Delivery.',
     canonical: `${BASE_URL}/`,
   },
   '/shop': {
-    title: 'Shop Luxury Minimalist Tracksuits & Sets | Elvane Wear',
-    description: 'Explore all limited-edition luxury tracksuits, premium heavyweight French terry sets, and refined loungewear crafted by Elvane Wear Atelier.',
+    title: 'Shop Luxury Minimalist Tracksuits & Sets | Elvane Wears',
+    description: 'Explore all limited-edition luxury tracksuits, premium heavyweight French terry sets, and refined loungewear crafted by Elvane Wears Atelier.',
     canonical: `${BASE_URL}/shop`,
   },
   '/about': {
-    title: 'About Our Brand & Faisalabad Heritage Craftsmanship | Elvane Wear',
-    description: 'Learn about Elvane Wear Atelier: engineered for movement, designed for stillness. Textile heritage, slow fashion, and architectural tailoring in Faisalabad, Pakistan.',
+    title: 'About Our Brand & Faisalabad Heritage Craftsmanship | Elvane Wears',
+    description: 'Learn about Elvane Wears Atelier: engineered for movement, designed for stillness. Textile heritage, slow fashion, and architectural tailoring in Faisalabad, Pakistan.',
     canonical: `${BASE_URL}/about`,
   },
   '/contact': {
-    title: 'Client Care & Atelier Inquiries | Elvane Wear',
-    description: 'Get in touch with the Elvane Wear Atelier team for styling guidance, sizing consultations, bespoke orders, and order assistance.',
+    title: 'Client Care & Atelier Inquiries | Elvane Wears',
+    description: 'Get in touch with the Elvane Wears Atelier team for styling guidance, sizing consultations, bespoke orders, and order assistance.',
     canonical: `${BASE_URL}/contact`,
   },
   '/returns': {
-    title: 'Returns & Exchange Policy | Elvane Wear Client Care Guarantee',
+    title: 'Returns & Exchange Policy | Elvane Wears Client Care Guarantee',
     description: 'Read our comprehensive client care guarantee and hassle-free returns & exchange policy for luxury tracksuit sets across Pakistan.',
     canonical: `${BASE_URL}/returns`,
   },
   '/return-policy': {
-    title: 'Returns & Exchange Policy | Elvane Wear Client Care Guarantee',
+    title: 'Returns & Exchange Policy | Elvane Wears Client Care Guarantee',
     description: 'Read our comprehensive client care guarantee and hassle-free returns & exchange policy for luxury tracksuit sets across Pakistan.',
     canonical: `${BASE_URL}/returns`,
   },
   '/track': {
-    title: 'Track Your Order Status | Elvane Wear Pakistan',
-    description: 'Track the real-time shipping and courier delivery status of your Elvane Wear luxury tracksuit order.',
+    title: 'Track Your Order Status | Elvane Wears Pakistan',
+    description: 'Track the real-time shipping and courier delivery status of your Elvane Wears luxury tracksuit order.',
     canonical: `${BASE_URL}/track`,
   },
 };
