@@ -148,3 +148,9 @@ for (const route of allRoutes) {
   console.log(`  ✓ Generated /${route.path} -> canonical: ${route.canonical}`);
 }
 console.log('✅ All static route shells generated successfully in client/dist/');
+
+// Ensure client/dist/sitemap.xml has the updated 7 active products
+if (fs.existsSync(sitemapPath)) {
+  fs.copyFileSync(sitemapPath, path.join(distDir, 'sitemap.xml'));
+  console.log('✅ client/dist/sitemap.xml synced with active products.');
+}
