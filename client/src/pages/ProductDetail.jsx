@@ -8,6 +8,7 @@ import Button3D from '../components/Button3D';
 import RelatedProducts from '../components/RelatedProducts';
 import api, { formatPKR } from '../utils/api';
 import { optimizeImageUrl, getResponsiveSrcSet } from '../utils/imageOptimizer';
+import { trackViewContent } from '../utils/metaPixel';
 
 export default function ProductDetail() {
   const { slug } = useParams();
@@ -44,6 +45,7 @@ export default function ProductDetail() {
         const firstActiveSize = data.sizes?.find((s) => s.active)?.name || '';
         setSelectedColor(firstActiveColor);
         setSelectedSize(firstActiveSize);
+        trackViewContent(data);
       } catch (err) {
         console.error('Failed to load product', err);
       } finally {

@@ -5,6 +5,7 @@ import CartDrawer from './components/CartDrawer';
 import Footer from './components/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
 import CanonicalManager from './components/CanonicalManager';
+import MetaPixelTracker from './components/MetaPixelTracker';
 import { useAuthStore } from './store/authStore';
 
 // Customer Pages
@@ -51,6 +52,7 @@ function Layout({ children }) {
     <>
       <ScrollToTop />
       <CanonicalManager />
+      <MetaPixelTracker />
       {!isAdminRoute && <Navbar />}
       {!isAdminRoute && <CartDrawer />}
       <main style={{ minHeight: isAdminRoute ? '100vh' : 'calc(100vh - 72px)' }}>

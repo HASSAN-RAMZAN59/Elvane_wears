@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ShieldCheck, Truck, Upload, CheckCircle, AlertCircle, Sparkles } from 'lucide-react';
@@ -6,6 +6,7 @@ import { useCartStore } from '../store/cartStore';
 import { useAuthStore } from '../store/authStore';
 import Button3D from '../components/Button3D';
 import api, { formatPKR } from '../utils/api';
+import { trackInitiateCheckout, trackPurchase } from '../utils/metaPixel';
 
 export default function Checkout() {
   const { items, getSubtotal, clearCart } = useCartStore();
@@ -29,13 +30,17 @@ export default function Checkout() {
 
   const [submitting, setSubmitting] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+  const hasTrackedCheckoutRef = useRef(false);
 
   useEffect(() => {
     if (items.length === 0) {
       navigate('/shop');
+    } else if (!hasTrackedCheckoutRef.current) {
+      hasTrackedCheckoutRef.current = true;
+      trackInitiateCheckout(items, getSubtotal());
     }
-    api.get('/announcements/active').then((res) => setAnnouncement(res.data)).catch(() => {});
-  }, [items, navigate]);
+    api.get('/announcements/active').then((res) => setAnnouncement(res.data)).catch(() => { });
+  }, [items, navigate, getSubtotal]);
 
   const handleSubmitOrder = async (e) => {
     e.preventDefault();
@@ -72,8 +77,18 @@ export default function Checkout() {
 
       formData.append('paymentMethod', 'COD');
 
+      const purchasedItems = [...items];
+      const fallbackSubtotal = getSubtotal();
+
       const { data } = await api.post('/orders', formData, {
         headers: { 'Content-Type': 'multipart/form-data' },
+      });
+
+      trackPurchase({
+        orderNumber: data.orderNumber,
+        orderId: data._id,
+        items: purchasedItems,
+        totalAmount: data.totalAmount ?? fallbackSubtotal,
       });
 
       clearCart();
@@ -438,7 +453,7 @@ export default function Checkout() {
               </div>
 
               <p style={{ fontSize: '11px', color: 'var(--mist)', textAlign: 'center', marginTop: '16px' }}>
-                By placing this order, you agree to Elvane Wears terms & return policy.
+                By placing this order, you agree to Elvane Wear terms & return policy.
               </p>
             </div>
           </div>

@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
+import { trackAddToCart } from '../utils/metaPixel';
 
 export const useCartStore = create(
   persist(
@@ -46,6 +47,8 @@ export const useCartStore = create(
             }]
           });
         }
+
+        trackAddToCart(product, color, size, quantity);
       },
 
       removeItem: (index) => {
