@@ -59,7 +59,7 @@ export default function Register() {
       >
         <div style={{ textAlign: 'center', marginBottom: '32px' }}>
           <span className="eyebrow" style={{ color: 'var(--champagne)' }}>
-            Welcome to Elvane Wears
+            Welcome to Elvane Wear
           </span>
           <h1
             style={{

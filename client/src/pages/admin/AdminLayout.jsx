@@ -27,14 +27,14 @@ export default function AdminLayout() {
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
               <img
                 src="/logo-icon.png"
-                alt="Elvane Wears"
+                alt="Elvane Wear"
                 style={{
                   height: '32px',
                   width: 'auto',
                 }}
               />
               <span className="eyebrow" style={{ color: 'var(--champagne)', fontSize: '10px' }}>
-                Elvane Wears Store
+                Elvane Wear Store
               </span>
             </div>
             <h2

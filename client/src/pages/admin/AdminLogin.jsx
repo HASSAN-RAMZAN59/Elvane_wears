@@ -152,7 +152,7 @@ export default function AdminLogin() {
             Store Admin Portal
           </h1>
           <p style={{ fontSize: '12px', color: 'rgba(255, 255, 255, 0.6)', lineHeight: 1.5 }}>
-            Restricted administrative portal for Elvane Wears management and operations.
+            Restricted administrative portal for Elvane Wear management and operations.
           </p>
         </div>
 
@@ -401,7 +401,7 @@ export default function AdminLogin() {
             onMouseLeave={(e) => (e.currentTarget.style.color = 'rgba(255, 255, 255, 0.65)')}
           >
             <ArrowLeft size={14} />
-            <span>Return to Elvane Wears Storefront</span>
+            <span>Return to Elvane Wear Storefront</span>
           </Link>
         </div>
       </motion.div>

@@ -276,7 +276,7 @@ export default function AdminInquiries() {
                       <td style={{ padding: '16px 20px', textAlign: 'right', whiteSpace: 'nowrap' }} onClick={(e) => e.stopPropagation()}>
                         <div style={{ display: 'inline-flex', gap: '8px', alignItems: 'center' }}>
                           <a
-                            href={`mailto:${inq.email}?subject=Re: ${encodeURIComponent(inq.subject)} — Elvane Wears Concierge`}
+                            href={`mailto:${inq.email}?subject=Re: ${encodeURIComponent(inq.subject)} — Elvane Wear Concierge`}
                             target="_blank"
                             rel="noreferrer"
                             title="Reply via Email"
@@ -459,7 +459,7 @@ export default function AdminInquiries() {
 
                 <div style={{ display: 'flex', gap: '10px' }}>
                   <a
-                    href={`mailto:${selectedInquiry.email}?subject=Re: ${encodeURIComponent(selectedInquiry.subject)} — Elvane Wears Support&body=Dear ${encodeURIComponent(selectedInquiry.name)},%0D%0A%0D%0AThank you for contacting Elvane Wears regarding "${encodeURIComponent(selectedInquiry.subject)}".%0D%0A%0D%0A`}
+                    href={`mailto:${selectedInquiry.email}?subject=Re: ${encodeURIComponent(selectedInquiry.subject)} — Elvane Wear Support&body=Dear ${encodeURIComponent(selectedInquiry.name)},%0D%0A%0D%0AThank you for contacting Elvane Wear regarding "${encodeURIComponent(selectedInquiry.subject)}".%0D%0A%0D%0A`}
                     target="_blank"
                     rel="noreferrer"
                     style={{ textDecoration: 'none' }}

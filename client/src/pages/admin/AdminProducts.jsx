@@ -1446,7 +1446,7 @@ export default function AdminProducts() {
                         <span style={{ color: '#5f6368', fontSize: '12px' }}>› product › {editSlug || 'tracksuit-slug'}</span>
                       </div>
                       <h4 style={{ fontSize: '18px', color: '#1a0dab', fontWeight: 500, fontFamily: 'Arial, sans-serif', lineHeight: 1.3, marginBottom: '4px' }}>
-                        {editSeoTitle || (editTitle ? `${editTitle} — Luxury Tracksuit Pakistan | Elvane Wears` : 'Tracksuit Set Title — Elvane Wears')}
+                        {editSeoTitle || (editTitle ? `${editTitle} — Luxury Tracksuit Pakistan | Elvane Wear` : 'Tracksuit Set Title — Elvane Wear')}
                       </h4>
                       <p style={{ fontSize: '13px', color: '#4d5156', fontFamily: 'Arial, sans-serif', lineHeight: 1.4, margin: 0 }}>
                         {editMetaDescription || (editDescription ? editDescription.slice(0, 155) + '...' : 'Shop luxury minimalist tracksuit sets crafted from premium combed cotton, luxury fleece, and heavyweight loopback in Pakistan with Cash on Delivery.')}
