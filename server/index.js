@@ -15,6 +15,7 @@ import orderRoutes from './routes/orders.js';
 import announcementRoutes from './routes/announcements.js';
 import superAdminRoutes from './routes/superAdmin.js';
 import inquiryRoutes from './routes/inquiries.js';
+import trackingRoutes from './routes/tracking.js';
 import Product from './models/Product.js';
 import { generateSitemapXml } from './services/sitemapService.js';
 
@@ -147,6 +148,7 @@ app.use(['/api/orders', '/orders'], orderRoutes);
 app.use(['/api/announcements', '/announcements'], announcementRoutes);
 app.use(['/api/super-admin', '/super-admin'], superAdminRoutes);
 app.use(['/api/inquiries', '/inquiries'], inquiryRoutes);
+app.use(['/api/tracking', '/tracking'], trackingRoutes);
 
 // Error handler
 app.use((err, req, res, next) => {

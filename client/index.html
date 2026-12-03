@@ -90,8 +90,10 @@
       t.src=v;s=b.getElementsByTagName(e)[0];
       s.parentNode.insertBefore(t,s)}(window,document,'script',
       'https://connect.facebook.net/en_US/fbevents.js');
+      var initPvId = 'pv_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10);
+      window.__elvaneInitPvId = initPvId;
       fbq('init', '1182832331353926');
-      fbq('track', 'PageView');
+      fbq('track', 'PageView', {}, { eventID: initPvId });
     </script>
     <!-- End Facebook Pixel Code -->
   </head>

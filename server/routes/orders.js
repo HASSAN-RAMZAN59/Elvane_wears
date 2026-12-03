@@ -7,6 +7,7 @@ import { protect, authorize, requireVerifiedEmail } from '../middleware/auth.js'
 import { upload } from '../middleware/upload.js';
 import { createAuditLog } from '../utils/auditLog.js';
 import { sendOrderPlacedEmail, sendOrderStatusUpdateEmail } from '../utils/email.js';
+import { sendMetaCapiEvent } from '../services/metaCapiService.js';
 
 const router = express.Router();
 
@@ -32,7 +33,7 @@ const optionalAuth = async (req, res, next) => {
 // Create order (Guests allowed without login/account, or registered users)
 router.post('/', optionalAuth, upload.single('jazzCashScreenshot'), async (req, res) => {
   try {
-    const { items, shippingAddress } = req.body;
+    const { items, shippingAddress, metaEventId, metaFbp, metaFbc, eventSourceUrl } = req.body;
     const parsedItems = JSON.parse(items);
     
     if (!parsedItems || parsedItems.length === 0) {
@@ -101,7 +102,43 @@ router.post('/', optionalAuth, upload.single('jazzCashScreenshot'), async (req, 
       });
     }
 
-    res.status(201).json(order);
+    // Trigger server-side Meta Conversions API Purchase event with event_id deduplication
+    const purchaseEventId = metaEventId || `purchase_${order.orderNumber}`;
+    sendMetaCapiEvent({
+      eventName: 'Purchase',
+      eventId: purchaseEventId,
+      eventSourceUrl: eventSourceUrl || 'https://elvanewears.com/checkout',
+      req,
+      userData: {
+        email: recipientEmail,
+        phone: parsedAddress.phone,
+        fullName: recipientName,
+        city: parsedAddress.city,
+        state: parsedAddress.state,
+        zip: parsedAddress.zip,
+        country: 'pk',
+        fbp: metaFbp,
+        fbc: metaFbc,
+        externalId: req.user?._id,
+      },
+      customData: {
+        currency: 'PKR',
+        value: subtotal,
+        content_type: 'product',
+        content_ids: orderItems.map((i) => String(i.product)),
+        contents: orderItems.map((i) => ({
+          id: String(i.product),
+          quantity: i.quantity,
+          item_price: i.price,
+        })),
+        num_items: orderItems.reduce((sum, i) => sum + i.quantity, 0),
+        order_id: order.orderNumber,
+      },
+    }).catch((err) => {
+      console.warn('Meta CAPI Purchase tracking error:', err.message);
+    });
+
+    res.status(201).json({ ...order.toObject(), metaEventId: purchaseEventId });
   } catch (error) {
     res.status(500).json({ message: error.message });
   }

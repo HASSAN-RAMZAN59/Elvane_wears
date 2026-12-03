@@ -6,7 +6,7 @@ import { useCartStore } from '../store/cartStore';
 import { useAuthStore } from '../store/authStore';
 import Button3D from '../components/Button3D';
 import api, { formatPKR } from '../utils/api';
-import { trackInitiateCheckout, trackPurchase } from '../utils/metaPixel';
+import { trackInitiateCheckout, trackPurchase, generateEventId, getFbp, getFbc } from '../utils/metaPixel';
 
 export default function Checkout() {
   const { items, getSubtotal, clearCart } = useCartStore();
@@ -77,6 +77,14 @@ export default function Checkout() {
 
       formData.append('paymentMethod', 'COD');
 
+      const purchaseEventId = generateEventId('pur');
+      formData.append('metaEventId', purchaseEventId);
+      const fbp = getFbp();
+      const fbc = getFbc();
+      if (fbp) formData.append('metaFbp', fbp);
+      if (fbc) formData.append('metaFbc', fbc);
+      formData.append('eventSourceUrl', window.location.href);
+
       const purchasedItems = [...items];
       const fallbackSubtotal = getSubtotal();
 
@@ -87,6 +95,7 @@ export default function Checkout() {
       trackPurchase({
         orderNumber: data.orderNumber,
         orderId: data._id,
+        eventId: data.metaEventId || purchaseEventId,
         items: purchasedItems,
         totalAmount: data.totalAmount ?? fallbackSubtotal,
       });
